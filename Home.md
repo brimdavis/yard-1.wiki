@@ -4,7 +4,7 @@ BSD 2-Clause license
 
 Work in progress, currently usable for modest assembly code projects running from internal BRAM.
 
-See the [documentation wiki page](https://github.com/brimdavis/yard-1.wiki.git/trunk/Documentation_Links) for a PDF of the latest Architecture Reference.
+See the [documentation wiki page](https://github.com/brimdavis/yard-1/wiki/Documentation_Links) for a PDF of the latest Architecture Reference.
 
 Repository contents:
 
